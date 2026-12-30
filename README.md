@@ -261,11 +261,4 @@ Pour une évaluation personnalisée, il est recommandé de consulter :
  
 **sa0**  
 Droit du numérique · Propriété intellectuelle
- 
----
- 
-##  Licence
- 
-Ce projet est distribué sous licence **MIT**.  
-Voir le fichier [LICENSE](LICENSE) pour le détail.
- 
+
